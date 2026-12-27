@@ -1,1 +1,10 @@
-{"display_name":"晓梦 · 记忆星海（预览）","author":"Xiaomeng","version":"0.2.0","loading_order":99,"requires":[],"optional":[],"js":"index.js"}
+{
+    "display_name": "晓梦 · 记忆星图",
+    "author": "Xiaomeng",
+    "version": "3.0.0",
+    "loading_order": 99,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css"
+}
